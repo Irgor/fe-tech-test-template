@@ -1,0 +1,412 @@
+{
+  "games": [
+    {
+      "uuid": "e8ad1354-460c-4c69-aa60-bb50b0c597bc",
+      "name": "Royal Flush Blackjack23",
+      "minimumBet": 1,
+      "active": true,
+      "theme": "Neon Nights",
+      "updatedAt": "2026-01-13T09:18:12+02:00"
+    },
+    {
+      "uuid": "2c3e26c7-d5ae-4db3-973a-2708c2f2760a",
+      "name": "European Roulette",
+      "minimumBet": 0.5,
+      "active": true,
+      "theme": "Velvet Royale",
+      "updatedAt": "2026-01-10T18:03:19+02:00"
+    },
+    {
+      "uuid": "e326eead-17ea-4001-86b4-ab0eb42cf900",
+      "name": "Baccarat Punto Banco",
+      "minimumBet": 2,
+      "active": true,
+      "theme": "Ancient Riches",
+      "updatedAt": "2025-12-05T14:27:56+02:00"
+    },
+    {
+      "uuid": "45bd2885-d47a-47fb-9ea2-3a40489821dd",
+      "name": "Casino Hold'em",
+      "minimumBet": 1,
+      "active": false,
+      "theme": "Cyber Safari",
+      "updatedAt": "2025-11-19T11:05:30+02:00"
+    },
+    {
+      "uuid": "0fe05052-0d6f-4743-80c0-6f88ca549ef0",
+      "name": "Craps Classic",
+      "minimumBet": 1,
+      "active": true,
+      "theme": "Mythic Seas",
+      "updatedAt": "2025-10-12T19:14:26+03:00"
+    },
+    {
+      "uuid": "fea62a14-c782-4834-9d49-3041497919ad",
+      "name": "Three Card Poker",
+      "minimumBet": 0.5,
+      "active": true,
+      "theme": "Desert Mirage",
+      "updatedAt": "2025-10-02T16:49:03+03:00"
+    },
+    {
+      "uuid": "9401514d-e052-4898-97e3-2e2146e9a9f7",
+      "name": "Sic Bo",
+      "minimumBet": 0.5,
+      "active": false,
+      "theme": "Neon Nights",
+      "updatedAt": "2025-09-21T10:55:02+03:00"
+    },
+    {
+      "uuid": "1e9d0159-eaa6-4918-b371-bb513353ce92",
+      "name": "Dragon Tiger",
+      "minimumBet": 1,
+      "active": true,
+      "theme": "Velvet Royale",
+      "updatedAt": "2025-09-01T11:34:05+03:00"
+    },
+    {
+      "uuid": "fe7c56c4-762b-4b1f-8372-d22ec4e94514",
+      "name": "Pai Gow Poker",
+      "minimumBet": 5,
+      "active": true,
+      "theme": "Ancient Riches",
+      "updatedAt": "2025-08-02T12:33:45+03:00"
+    },
+    {
+      "uuid": "e18e2b97-bd19-4189-ae93-8a5c38d2e83d",
+      "name": "Video Poker Jacks or Better",
+      "minimumBet": 0.25,
+      "active": true,
+      "theme": "Cyber Safari",
+      "updatedAt": "2025-07-16T15:47:22+03:00"
+    },
+    {
+      "uuid": "1c9e310d-725f-43e9-83c3-674a1be08a04",
+      "name": "Blackjack Spanish 21",
+      "minimumBet": 1,
+      "active": true,
+      "theme": "Mythic Seas",
+      "updatedAt": "2025-06-12T12:11:55+03:00"
+    },
+    {
+      "uuid": "3e50ba93-57fa-4fba-8476-4a49b61f0bac",
+      "name": "Roulette Lightning",
+      "minimumBet": 0.5,
+      "active": false,
+      "theme": "Desert Mirage",
+      "updatedAt": "2025-05-29T09:07:38+03:00"
+    },
+    {
+      "uuid": "83c32f07-dd07-44e1-86f0-f24b1ef33ffb",
+      "name": "Baccarat No Commission",
+      "minimumBet": 5,
+      "active": true,
+      "theme": "Neon Nights",
+      "updatedAt": "2025-05-03T22:19:40+03:00"
+    },
+    {
+      "uuid": "68715339-8f2e-4721-bec8-d4b253c0146e",
+      "name": "Andar Bahar",
+      "minimumBet": 1,
+      "active": false,
+      "theme": "Velvet Royale",
+      "updatedAt": "2025-04-21T10:14:51+03:00"
+    },
+    {
+      "uuid": "c036ada5-ef94-4bea-8125-58bad605f6d0",
+      "name": "Teen Patti",
+      "minimumBet": 1,
+      "active": true,
+      "theme": "Ancient Riches",
+      "updatedAt": "2025-04-02T13:55:27+03:00"
+    },
+    {
+      "uuid": "3194860c-65ff-43ac-9499-9b1088511fd3",
+      "name": "Keno Quick Pick",
+      "minimumBet": 0.2,
+      "active": true,
+      "theme": "Cyber Safari",
+      "updatedAt": "2025-03-14T09:39:58+02:00"
+    },
+    {
+      "uuid": "745b1698-f8f3-40ee-b9ad-9d0d7f3b9abb",
+      "name": "Bingo 90-Ball",
+      "minimumBet": 0.1,
+      "active": false,
+      "theme": "Mythic Seas",
+      "updatedAt": "2025-02-27T21:50:17+02:00"
+    },
+    {
+      "uuid": "b23895d9-34d1-4a66-9045-c722f0cfb33b",
+      "name": "Big Wheel Deluxe",
+      "minimumBet": 1,
+      "active": true,
+      "theme": "Desert Mirage",
+      "updatedAt": "2025-02-05T09:33:44+02:00"
+    },
+    {
+      "uuid": "377a0b85-23fa-4f33-9119-bb42b299a7bb",
+      "name": "Caribbean Stud Poker",
+      "minimumBet": 1,
+      "active": false,
+      "theme": "Neon Nights",
+      "updatedAt": "2025-01-18T20:18:12+02:00"
+    },
+    {
+      "uuid": "c5112470-78b1-4712-872a-af65daf9f7fe",
+      "name": "Ultimate Texas Hold'em",
+      "minimumBet": 2,
+      "active": true,
+      "theme": "Velvet Royale",
+      "updatedAt": "2024-12-30T08:22:51+02:00"
+    },
+    {
+      "uuid": "c78fe3a3-40d2-4d30-a507-a12130e6e91a",
+      "name": "Slots: Neon Gems",
+      "minimumBet": 0.1,
+      "active": true,
+      "theme": "Neon Nights",
+      "updatedAt": "2026-01-09T12:05:11+02:00"
+    },
+    {
+      "uuid": "0b0d8365-3688-46aa-98ec-40cefaab561f",
+      "name": "Slots: Pharaoh's Vault",
+      "minimumBet": 0.2,
+      "active": true,
+      "theme": "Ancient Riches",
+      "updatedAt": "2025-12-20T17:48:39+02:00"
+    },
+    {
+      "uuid": "e7e38e00-634a-45bf-84bd-06ba0e33f7c3",
+      "name": "Slots: Circuit Safari",
+      "minimumBet": 0.25,
+      "active": false,
+      "theme": "Cyber Safari",
+      "updatedAt": "2025-11-28T08:16:57+02:00"
+    },
+    {
+      "uuid": "afd7f16d-8d0e-4fc4-ac69-ab326821ad45",
+      "name": "Slots: Ocean Titans",
+      "minimumBet": 0.25,
+      "active": true,
+      "theme": "Mythic Seas",
+      "updatedAt": "2025-10-20T20:01:03+03:00"
+    },
+    {
+      "uuid": "4ae8bb31-0c5e-408d-b16a-689823654863",
+      "name": "Slots: Velvet Diamonds",
+      "minimumBet": 0.5,
+      "active": true,
+      "theme": "Velvet Royale",
+      "updatedAt": "2025-10-07T14:09:26+03:00"
+    },
+    {
+      "uuid": "04579410-59d6-4548-9dcd-ee8c15a15612",
+      "name": "Slots: Mirage Jackpots",
+      "minimumBet": 0.2,
+      "active": false,
+      "theme": "Desert Mirage",
+      "updatedAt": "2025-09-16T22:32:10+03:00"
+    },
+    {
+      "uuid": "6683a0b1-10af-449a-a082-cf7586ad38e7",
+      "name": "Slots: Lunar Lounge",
+      "minimumBet": 0.1,
+      "active": true,
+      "theme": "Neon Nights",
+      "updatedAt": "2025-08-24T19:10:52+03:00"
+    },
+    {
+      "uuid": "651dc3eb-a2b6-4845-9c1a-52e4fde0836d",
+      "name": "Slots: Temple Treasures",
+      "minimumBet": 0.2,
+      "active": true,
+      "theme": "Ancient Riches",
+      "updatedAt": "2025-07-03T11:57:41+03:00"
+    },
+    {
+      "uuid": "a8a9da12-96e4-400e-a3cf-de3116497cf6",
+      "name": "Slots: Robo Rumble",
+      "minimumBet": 0.25,
+      "active": false,
+      "theme": "Cyber Safari",
+      "updatedAt": "2025-06-20T07:44:29+03:00"
+    },
+    {
+      "uuid": "ba78249a-27dd-4994-b775-b07d7c04fcfd",
+      "name": "Slots: Siren's Spin",
+      "minimumBet": 0.1,
+      "active": true,
+      "theme": "Mythic Seas",
+      "updatedAt": "2025-05-25T19:10:52+03:00"
+    },
+    {
+      "uuid": "36b9ad7d-5607-4ae3-aa10-9e9d81df2e4e",
+      "name": "Slots: High Society Heist",
+      "minimumBet": 0.5,
+      "active": true,
+      "theme": "Velvet Royale",
+      "updatedAt": "2025-04-09T10:08:07+03:00"
+    },
+    {
+      "uuid": "b8a2913d-854f-4af3-8d19-df0a4e587bd3",
+      "name": "Slots: Sandstorm Spins",
+      "minimumBet": 0.1,
+      "active": false,
+      "theme": "Desert Mirage",
+      "updatedAt": "2025-03-05T16:26:18+02:00"
+    },
+    {
+      "uuid": "6705dc35-a35c-4d46-bdeb-405f86514489",
+      "name": "Slots: Night Market Riches",
+      "minimumBet": 0.2,
+      "active": true,
+      "theme": "Neon Nights",
+      "updatedAt": "2025-02-12T21:17:35+02:00"
+    },
+    {
+      "uuid": "2569c401-7b27-4216-95a9-b03e21db9ef8",
+      "name": "Slots: Golden Scarabs",
+      "minimumBet": 0.25,
+      "active": false,
+      "theme": "Ancient Riches",
+      "updatedAt": "2025-01-26T09:58:03+02:00"
+    },
+    {
+      "uuid": "bbb98737-828a-4fbd-8c80-0830bc1e11af",
+      "name": "Slots: Neon Outrun Reels",
+      "minimumBet": 0.25,
+      "active": true,
+      "theme": "Cyber Safari",
+      "updatedAt": "2024-12-30T15:30:49+02:00"
+    },
+    {
+      "uuid": "161ff7fa-e8e5-440d-a851-edd03cd123c5",
+      "name": "Slots: Kraken's Cache",
+      "minimumBet": 0.2,
+      "active": true,
+      "theme": "Mythic Seas",
+      "updatedAt": "2024-11-14T18:02:21+02:00"
+    },
+    {
+      "uuid": "844bf7c8-db66-4bbd-afeb-338f16635973",
+      "name": "Slots: Royal Orchid",
+      "minimumBet": 0.5,
+      "active": false,
+      "theme": "Velvet Royale",
+      "updatedAt": "2024-10-04T12:12:12+03:00"
+    },
+    {
+      "uuid": "70aeaf8b-3713-47f0-bb3c-f8bba15e12e2",
+      "name": "Slots: Dune Runner",
+      "minimumBet": 0.1,
+      "active": true,
+      "theme": "Desert Mirage",
+      "updatedAt": "2024-09-10T20:40:00+03:00"
+    },
+    {
+      "uuid": "2fce906e-6b47-46f3-909d-f4679dcfb72a",
+      "name": "Live Blackjack VIP",
+      "minimumBet": 10,
+      "active": true,
+      "theme": "Velvet Royale",
+      "updatedAt": "2026-01-06T20:22:10+02:00"
+    },
+    {
+      "uuid": "5f73f695-7f1f-43de-b928-9b78ebabe589",
+      "name": "Live Roulette Studio",
+      "minimumBet": 1,
+      "active": true,
+      "theme": "Neon Nights",
+      "updatedAt": "2025-12-11T19:02:44+02:00"
+    },
+    {
+      "uuid": "b258143b-0910-45f2-bb87-a11dd401483c",
+      "name": "Live Baccarat Salon",
+      "minimumBet": 5,
+      "active": false,
+      "theme": "Velvet Royale",
+      "updatedAt": "2025-11-02T21:11:05+02:00"
+    },
+    {
+      "uuid": "99be261a-694c-4907-b3f1-bd4eb236eda4",
+      "name": "Jackpot Dice Duel",
+      "minimumBet": 0.5,
+      "active": true,
+      "theme": "Desert Mirage",
+      "updatedAt": "2025-10-31T20:18:12+03:00"
+    },
+    {
+      "uuid": "6f91604b-4c9b-40cf-a5aa-d3bd4147aca3",
+      "name": "Poker Dice",
+      "minimumBet": 0.25,
+      "active": false,
+      "theme": "Mythic Seas",
+      "updatedAt": "2025-09-07T13:31:19+03:00"
+    },
+    {
+      "uuid": "389d973a-87ab-4e14-882d-5e6698c70ad0",
+      "name": "Mini Roulette",
+      "minimumBet": 0.2,
+      "active": true,
+      "theme": "Cyber Safari",
+      "updatedAt": "2025-08-16T22:10:02+03:00"
+    },
+    {
+      "uuid": "1c8e31e0-350a-4f15-8a00-740f005d066c",
+      "name": "Blackjack Double Exposure",
+      "minimumBet": 2,
+      "active": true,
+      "theme": "Ancient Riches",
+      "updatedAt": "2025-07-22T19:27:13+03:00"
+    },
+    {
+      "uuid": "fd009961-84b0-4050-92a2-c513aecd057d",
+      "name": "French Roulette",
+      "minimumBet": 1,
+      "active": false,
+      "theme": "Velvet Royale",
+      "updatedAt": "2025-06-29T10:12:55+03:00"
+    },
+    {
+      "uuid": "cbb89a83-fd7c-4939-8346-d1c652ba9824",
+      "name": "Texas Hold'em Bonus",
+      "minimumBet": 2,
+      "active": true,
+      "theme": "Neon Nights",
+      "updatedAt": "2025-05-07T09:44:18+03:00"
+    },
+    {
+      "uuid": "d6e0fa8c-ae81-4328-9530-8677f4b2e2d9",
+      "name": "War Card Game",
+      "minimumBet": 0.25,
+      "active": true,
+      "theme": "Mythic Seas",
+      "updatedAt": "2025-04-12T08:40:18+03:00"
+    },
+    {
+      "uuid": "693d73ca-62a5-4a4d-800b-9595a152b566",
+      "name": "Fan-Tan",
+      "minimumBet": 1,
+      "active": false,
+      "theme": "Ancient Riches",
+      "updatedAt": "2025-03-16T17:06:41+02:00"
+    },
+    {
+      "uuid": "ac7186ba-b6c6-44fb-81c6-337cacc16406",
+      "name": "Hi-Lo Card Duel",
+      "minimumBet": 0.2,
+      "active": true,
+      "theme": "Cyber Safari",
+      "updatedAt": "2025-02-21T07:18:09+02:00"
+    },
+    {
+      "uuid": "2723d118-3457-4fed-9107-495241247663",
+      "name": "Let It Ride",
+      "minimumBet": 0.25,
+      "active": false,
+      "theme": "Desert Mirage",
+      "updatedAt": "2025-01-09T23:09:37+02:00"
+    }
+  ]
+}
